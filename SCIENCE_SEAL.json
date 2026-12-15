@@ -1,0 +1,21 @@
+{
+  "files": {
+    "PROTOCOL.md": "363d3ef6e29987da49e0c1ca159cdbaba3a360d9ae24a4a9b585e09c79177b47",
+    "SOURCE_REVIEW_AMENDMENT.md": "99feeba3ad18512c3b5399a74f15af77518f6c7dd223fcf960d2e2428760aa0a",
+    "SOURCE_PIN.json": "a3ec48747304711105c503f5a8e2568d503ff1a66c41c673970dff36a68c88b3",
+    "input.json": "ddb839ff78f7cc36fada87b9ce750dfed63416e332f6631671ccea75faa4f429",
+    "calibrate.py": "70f523a6ac35e90555a0349442d3a6f120b7c9a11c3861391e3a676f5205417b",
+    "restricted_data.py": "bdc54556329d595094f30c03d034c4169274cdef4188de93bdb0088efe1cb8ff",
+    "extract.py": "fc6c14ee3c8e8eae1cf123649e56982c4109d14ab30087cb4aa7b68ba609baef",
+    "run_study.py": "917969e30c7b91c3b1e333f0b600f1a281c8c67ac1c4a1687aec6f2b8018efda",
+    "check_fixtures.py": "6a24e28ce00d364060b416d8e6edee094aadadd2bb7cc9c2a0a9fef158ff07fb",
+    "source/detectors.py": "0af673e549dca0ef078b2a392a227d6ab93e74da445ec506f1526c908389c5f7",
+    "source/LICENSE": "92d4dfb71ad0b8827bcf0552b8064da4e7a8caacbc926c4d2a2f41a71dd58d16",
+    "FREEZE.json": "dec79a97e81ac856d81ce3d99bfff6e57cac661d1cf7fc44d63502c0be418ba7",
+    "validate_study.py": "905f99d60a2ee8b6c8a383cbdf55c307a0e96caf1cb6a0b3c164e16763ab2b02",
+    "results/first-results.json": "a19f8c915b395919c75e7340bea0b66244e0f8f127c398c0fd1c3df740f8720a",
+    "results/independent-validation.json": "4addb981d5344c02131e0a951467bdcba8d71613170c47e94cd5786def4571dc",
+    "FINDINGS.md": "6eb8ffa42a6ed6e924662a44074ce0011dfac50f392797561c1913eda9cc5fcd"
+  },
+  "scope": "Frozen own numerical audit plus results; no rawarchive/PDF/QA/environment or raw images."
+}

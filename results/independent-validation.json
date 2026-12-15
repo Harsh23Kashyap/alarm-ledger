@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "arm_risk_combinations": 12,
+  "episode_decisions_reconstructed": 240,
+  "calibration": 10,
+  "test": 20,
+  "checks": "Scalar rational quantile interpolation, corrected rank/infinity, everyfirstalarm/time/label/count; frozen hashes. Same frozen numericalprojection trusted; not a fresh robot/model run."
+}

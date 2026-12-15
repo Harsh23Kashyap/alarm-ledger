@@ -1,0 +1,7 @@
+# Alarm Ledger — design contract
+
+A review instrument for the cost of fewer warnings. Steel paper, burgundy warning lines, warm neutral rank marker. Condensed BigShoulders headings with PublicSans body, both locally bundled with original notices. A single paired comparison leads to an episode rail and measured score plot. No robot illustration or claim of live control. Findings before methods; all results from the frozen20episodecensus, source paths always visible.
+
+Risk buttons5/10/20 explicitly nominal/exploratory except frozenprimary10. Both calibrated rules shown simultaneously; infinity gets a textual state, never a misleading off-chart finite line. Every animated step reads a saved sample only; finitePlay/Next/Reset with hidden/offscreen/reduced-motion stop. Timeline table and semantic summaries accompanySVG. Episodebuttons and riskcontrols keyboard accessible; loading/integrityerror hiddenapp/Retry. Local notes+clear/undo and text/JSON/escapedHTML exports. No network sends.
+
+Desktop asymmetricopening+ledger, phone stacked and horizontalplot/table only, 200%fontscale anddarktheme. OwnpresentationtoolbarandprotectedCSSeditorreused. Defaulttext concise and negativefindingprominent. Preserve all16sciencefiles; UIchanges outside frozenresults. NativeQA all20×3selections, source/numeric rowchecks, notes/reload/exports, true404/checksumRetry, phone390200%,tablet820dark,keyboardskip andeditor. Manualspokenreader/OSmotion/fullSVG/dragprint/multibrowser gaps explicit. No independent designer score claimed.

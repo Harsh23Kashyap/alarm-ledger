@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/agiachris/sentinel",
+  "commit": "6dc89ca4cb30f75ce834811c2d1b31f7ffadf7b5",
+  "files": {
+    "README.md": "85d63068108ce3d26ecf58ad65620dd8574a1a3d041934c0d18bae629213c6de",
+    "LICENSE": "92d4dfb71ad0b8827bcf0552b8064da4e7a8caacbc926c4d2a2f41a71dd58d16",
+    "scripts/download/download_datasets.sh": "29ed34ac2bf7ef76a1cbe16f95b0cf01f3c75523973700bdac4b60c13ebf3bbd",
+    "sentinel/bc/ood_detection/detectors.py": "0af673e549dca0ef078b2a392a227d6ab93e74da445ec506f1526c908389c5f7",
+    "sentinel/bc/ood_detection/metric_utils.py": "e9bd4cc1190e9e0234b6cb02a2695ebe0e09c9f209bcf483a84bb5d8280f0178",
+    "notebooks/final_results/results.py": "0ae1efd74f01f1981a35ce7ff0856bf45c2d11540f78e80c51cb5d6d1cdff89e"
+  },
+  "paper_sha256": "92a6cf1cfdcf05323a0dd929a06ccba62ae70176e24512eda8e4972e608a041c",
+  "license": "MIT; retain attribution; dataset license review pending before any public subset release"
+}

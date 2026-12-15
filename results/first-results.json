@@ -1,0 +1,2094 @@
+{
+  "complete": true,
+  "cases": 20,
+  "calibration": 10,
+  "arms": [
+    {
+      "alpha": "0.05",
+      "arm": "released_maximum",
+      "threshold": 9.187366441831543,
+      "threshold_is_infinite": false,
+      "rank": null,
+      "counts": {
+        "TP": 8,
+        "FP": 1,
+        "FN": 2,
+        "TN": 9
+      },
+      "records": [
+        {
+          "id": "test-ep0000",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 8,
+          "detection_seconds": 12.0
+        },
+        {
+          "id": "test-ep0001",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0002",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 7,
+          "detection_seconds": 10.666666666666666
+        },
+        {
+          "id": "test-ep0003",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0004",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0005",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0006",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0007",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0008",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0009",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0010",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 8,
+          "detection_seconds": 12.0
+        },
+        {
+          "id": "test-ep0011",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0012",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0013",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 7,
+          "detection_seconds": 10.666666666666666
+        },
+        {
+          "id": "test-ep0014",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0015",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0016",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0017",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0018",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0019",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        }
+      ]
+    },
+    {
+      "alpha": "0.05",
+      "arm": "ordinary_maximum_quantile",
+      "threshold": 9.187366441831543,
+      "threshold_is_infinite": false,
+      "rank": null,
+      "counts": {
+        "TP": 8,
+        "FP": 1,
+        "FN": 2,
+        "TN": 9
+      },
+      "records": [
+        {
+          "id": "test-ep0000",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 8,
+          "detection_seconds": 12.0
+        },
+        {
+          "id": "test-ep0001",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0002",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 7,
+          "detection_seconds": 10.666666666666666
+        },
+        {
+          "id": "test-ep0003",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0004",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0005",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0006",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0007",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0008",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0009",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0010",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 8,
+          "detection_seconds": 12.0
+        },
+        {
+          "id": "test-ep0011",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0012",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0013",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 7,
+          "detection_seconds": 10.666666666666666
+        },
+        {
+          "id": "test-ep0014",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0015",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0016",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0017",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0018",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0019",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        }
+      ]
+    },
+    {
+      "alpha": "0.05",
+      "arm": "rank_terminal",
+      "threshold": null,
+      "threshold_is_infinite": true,
+      "rank": 11,
+      "counts": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 10,
+        "TN": 10
+      },
+      "records": [
+        {
+          "id": "test-ep0000",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0001",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0002",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0003",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0004",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0005",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0006",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0007",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0008",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0009",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0010",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0011",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0012",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0013",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0014",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0015",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0016",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0017",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0018",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0019",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        }
+      ]
+    },
+    {
+      "alpha": "0.05",
+      "arm": "rank_maximum",
+      "threshold": null,
+      "threshold_is_infinite": true,
+      "rank": 11,
+      "counts": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 10,
+        "TN": 10
+      },
+      "records": [
+        {
+          "id": "test-ep0000",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0001",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0002",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0003",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0004",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0005",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0006",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0007",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0008",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0009",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0010",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0011",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0012",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0013",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0014",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0015",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0016",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0017",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0018",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0019",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        }
+      ]
+    },
+    {
+      "alpha": "0.10",
+      "arm": "released_maximum",
+      "threshold": 7.770082997125681,
+      "threshold_is_infinite": false,
+      "rank": null,
+      "counts": {
+        "TP": 9,
+        "FP": 3,
+        "FN": 1,
+        "TN": 7
+      },
+      "records": [
+        {
+          "id": "test-ep0000",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0001",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0002",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0003",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0004",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0005",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0006",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0007",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0008",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0009",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0010",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0011",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 3,
+          "detection_seconds": 5.333333333333333
+        },
+        {
+          "id": "test-ep0012",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0013",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0014",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0015",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0016",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0017",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0018",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0019",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 8,
+          "detection_seconds": 12.0
+        }
+      ]
+    },
+    {
+      "alpha": "0.10",
+      "arm": "ordinary_maximum_quantile",
+      "threshold": 7.770082997125681,
+      "threshold_is_infinite": false,
+      "rank": null,
+      "counts": {
+        "TP": 9,
+        "FP": 3,
+        "FN": 1,
+        "TN": 7
+      },
+      "records": [
+        {
+          "id": "test-ep0000",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0001",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0002",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0003",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0004",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0005",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0006",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0007",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0008",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0009",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0010",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0011",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 3,
+          "detection_seconds": 5.333333333333333
+        },
+        {
+          "id": "test-ep0012",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0013",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0014",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0015",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0016",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0017",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0018",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0019",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 8,
+          "detection_seconds": 12.0
+        }
+      ]
+    },
+    {
+      "alpha": "0.10",
+      "arm": "rank_terminal",
+      "threshold": 10.604649886537409,
+      "threshold_is_infinite": false,
+      "rank": 10,
+      "counts": {
+        "TP": 6,
+        "FP": 0,
+        "FN": 4,
+        "TN": 10
+      },
+      "records": [
+        {
+          "id": "test-ep0000",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 8,
+          "detection_seconds": 12.0
+        },
+        {
+          "id": "test-ep0001",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 8,
+          "detection_seconds": 12.0
+        },
+        {
+          "id": "test-ep0002",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0003",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0004",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0005",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0006",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0007",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0008",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0009",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0010",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0011",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0012",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0013",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 8,
+          "detection_seconds": 12.0
+        },
+        {
+          "id": "test-ep0014",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0015",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0016",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0017",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0018",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 7,
+          "detection_seconds": 10.666666666666666
+        },
+        {
+          "id": "test-ep0019",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        }
+      ]
+    },
+    {
+      "alpha": "0.10",
+      "arm": "rank_maximum",
+      "threshold": 10.604649886537409,
+      "threshold_is_infinite": false,
+      "rank": 10,
+      "counts": {
+        "TP": 6,
+        "FP": 0,
+        "FN": 4,
+        "TN": 10
+      },
+      "records": [
+        {
+          "id": "test-ep0000",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 8,
+          "detection_seconds": 12.0
+        },
+        {
+          "id": "test-ep0001",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 8,
+          "detection_seconds": 12.0
+        },
+        {
+          "id": "test-ep0002",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0003",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0004",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0005",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0006",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0007",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0008",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0009",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0010",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0011",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0012",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0013",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 8,
+          "detection_seconds": 12.0
+        },
+        {
+          "id": "test-ep0014",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0015",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0016",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0017",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0018",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 7,
+          "detection_seconds": 10.666666666666666
+        },
+        {
+          "id": "test-ep0019",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        }
+      ]
+    },
+    {
+      "alpha": "0.20",
+      "arm": "released_maximum",
+      "threshold": 6.854748372679134,
+      "threshold_is_infinite": false,
+      "rank": null,
+      "counts": {
+        "TP": 9,
+        "FP": 3,
+        "FN": 1,
+        "TN": 7
+      },
+      "records": [
+        {
+          "id": "test-ep0000",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0001",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0002",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0003",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0004",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0005",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0006",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0007",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0008",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0009",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0010",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0011",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 3,
+          "detection_seconds": 5.333333333333333
+        },
+        {
+          "id": "test-ep0012",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0013",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0014",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0015",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0016",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0017",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0018",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 3,
+          "detection_seconds": 5.333333333333333
+        },
+        {
+          "id": "test-ep0019",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 7,
+          "detection_seconds": 10.666666666666666
+        }
+      ]
+    },
+    {
+      "alpha": "0.20",
+      "arm": "ordinary_maximum_quantile",
+      "threshold": 6.854748372679134,
+      "threshold_is_infinite": false,
+      "rank": null,
+      "counts": {
+        "TP": 9,
+        "FP": 3,
+        "FN": 1,
+        "TN": 7
+      },
+      "records": [
+        {
+          "id": "test-ep0000",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0001",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0002",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0003",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0004",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0005",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0006",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0007",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0008",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0009",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0010",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0011",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 3,
+          "detection_seconds": 5.333333333333333
+        },
+        {
+          "id": "test-ep0012",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0013",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0014",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0015",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0016",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0017",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0018",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 3,
+          "detection_seconds": 5.333333333333333
+        },
+        {
+          "id": "test-ep0019",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 7,
+          "detection_seconds": 10.666666666666666
+        }
+      ]
+    },
+    {
+      "alpha": "0.20",
+      "arm": "rank_terminal",
+      "threshold": 7.4551311205243795,
+      "threshold_is_infinite": false,
+      "rank": 9,
+      "counts": {
+        "TP": 9,
+        "FP": 3,
+        "FN": 1,
+        "TN": 7
+      },
+      "records": [
+        {
+          "id": "test-ep0000",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0001",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0002",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0003",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0004",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0005",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0006",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0007",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0008",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0009",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0010",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0011",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 3,
+          "detection_seconds": 5.333333333333333
+        },
+        {
+          "id": "test-ep0012",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0013",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0014",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0015",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0016",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0017",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0018",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0019",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 7,
+          "detection_seconds": 10.666666666666666
+        }
+      ]
+    },
+    {
+      "alpha": "0.20",
+      "arm": "rank_maximum",
+      "threshold": 7.4551311205243795,
+      "threshold_is_infinite": false,
+      "rank": 9,
+      "counts": {
+        "TP": 9,
+        "FP": 3,
+        "FN": 1,
+        "TN": 7
+      },
+      "records": [
+        {
+          "id": "test-ep0000",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0001",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0002",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0003",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0004",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0005",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0006",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0007",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0008",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0009",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0010",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 6,
+          "detection_seconds": 9.333333333333334
+        },
+        {
+          "id": "test-ep0011",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 3,
+          "detection_seconds": 5.333333333333333
+        },
+        {
+          "id": "test-ep0012",
+          "predicted_failure": true,
+          "success": true,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0013",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 5,
+          "detection_seconds": 8.0
+        },
+        {
+          "id": "test-ep0014",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0015",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0016",
+          "predicted_failure": false,
+          "success": true,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0017",
+          "predicted_failure": false,
+          "success": false,
+          "first_index": null,
+          "detection_seconds": null
+        },
+        {
+          "id": "test-ep0018",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 4,
+          "detection_seconds": 6.666666666666667
+        },
+        {
+          "id": "test-ep0019",
+          "predicted_failure": true,
+          "success": false,
+          "first_index": 7,
+          "detection_seconds": 10.666666666666666
+        }
+      ]
+    }
+  ],
+  "primary": {
+    "test-ep0000": {
+      "released": true,
+      "rank_maximum": true,
+      "success": false
+    },
+    "test-ep0001": {
+      "released": true,
+      "rank_maximum": true,
+      "success": false
+    },
+    "test-ep0002": {
+      "released": true,
+      "rank_maximum": false,
+      "success": false
+    },
+    "test-ep0003": {
+      "released": false,
+      "rank_maximum": false,
+      "success": true
+    },
+    "test-ep0004": {
+      "released": false,
+      "rank_maximum": false,
+      "success": true
+    },
+    "test-ep0005": {
+      "released": true,
+      "rank_maximum": false,
+      "success": true
+    },
+    "test-ep0006": {
+      "released": false,
+      "rank_maximum": false,
+      "success": true
+    },
+    "test-ep0007": {
+      "released": true,
+      "rank_maximum": false,
+      "success": true
+    },
+    "test-ep0008": {
+      "released": false,
+      "rank_maximum": false,
+      "success": true
+    },
+    "test-ep0009": {
+      "released": false,
+      "rank_maximum": false,
+      "success": true
+    },
+    "test-ep0010": {
+      "released": true,
+      "rank_maximum": false,
+      "success": false
+    },
+    "test-ep0011": {
+      "released": true,
+      "rank_maximum": true,
+      "success": false
+    },
+    "test-ep0012": {
+      "released": true,
+      "rank_maximum": false,
+      "success": true
+    },
+    "test-ep0013": {
+      "released": true,
+      "rank_maximum": true,
+      "success": false
+    },
+    "test-ep0014": {
+      "released": true,
+      "rank_maximum": true,
+      "success": false
+    },
+    "test-ep0015": {
+      "released": false,
+      "rank_maximum": false,
+      "success": true
+    },
+    "test-ep0016": {
+      "released": false,
+      "rank_maximum": false,
+      "success": true
+    },
+    "test-ep0017": {
+      "released": false,
+      "rank_maximum": false,
+      "success": false
+    },
+    "test-ep0018": {
+      "released": true,
+      "rank_maximum": true,
+      "success": false
+    },
+    "test-ep0019": {
+      "released": true,
+      "rank_maximum": false,
+      "success": false
+    }
+  },
+  "input_sha256": "ddb839ff78f7cc36fada87b9ce750dfed63416e332f6631671ccea75faa4f429",
+  "score_diagnostics": {
+    "calibration-ep0000": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "calibration-ep0001": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "calibration-ep0002": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "calibration-ep0003": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "calibration-ep0004": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "calibration-ep0005": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "calibration-ep0006": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "calibration-ep0007": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "calibration-ep0008": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "calibration-ep0009": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0000": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0001": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0002": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0003": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0004": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0005": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0006": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0007": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0008": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0009": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0010": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0011": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0012": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0013": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0014": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0015": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0016": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0017": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0018": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    },
+    "test-ep0019": {
+      "max_minus_terminal": 0.0,
+      "negative_increments": 0
+    }
+  },
+  "joint_calibration": "unrun; missing calibration VLM predictions",
+  "scope": "Retrospective cached single-task census; no new model, robot, safety or OOD guarantee."
+}
