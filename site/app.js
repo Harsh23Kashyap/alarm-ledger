@@ -8,7 +8,10 @@ function arm(name){return data.results.arms.find(x=>x.alpha===alpha&&x.arm===nam
 function result(name){return arm(name).records.find(x=>x.id===current.id);}
 function stop(){if(timer)clearInterval(timer);timer=null;$('play').textContent='Play samples';}
 function verdict(name,label){const r=result(name);return `<strong>${label}</strong>${r.predicted_failure?'Warning at '+fixed(r.detection_seconds)+' s':'No warning in this saved episode'}`;}
-function plot(){
+function announceSample(prefix = '') {
+  $('replay-announcement').textContent = prefix + $('step-status').textContent;
+}
+function plot(announce = true){
  const original=arm('released_maximum'),rank=arm('rank_maximum');const scores=current.cumulative,times=current.times.map(t=>t/3),maxX=Math.max(...times,1),maxY=Math.max(...scores,original.threshold,rank.threshold||0,1)*1.12;
  const x=t=>65+t/maxX*690,y=s=>275-s/maxY*225;let svg=`<svg viewBox="0 0 810 330" role="img" aria-label="Saved cumulative score for episode ${current.episode}, with released and finite-rank thresholds"><title>Actual saved samples and calibrated thresholds</title>`;
  for(let i=0;i<=4;i++){const v=maxY*i/4,yy=y(v);svg+=`<line x1="65" y1="${yy}" x2="755" y2="${yy}" class="grid-line"/><text x="53" y="${yy+4}" text-anchor="end" class="plot-text">${fixed(v,1)}</text>`;const tt=maxX*i/4;svg+=`<text x="${x(tt)}" y="300" text-anchor="middle" class="plot-text">${fixed(tt,1)}</text>`;}
@@ -19,6 +22,7 @@ function plot(){
  for(let i=0;i<scores.length;i++)svg+=`<circle cx="${x(times[i])}" cy="${y(scores[i])}" r="${i===step?6:3}" class="score-point${i===step?' current':''}"/>`;
  $('plot').innerHTML=svg+'</svg>';$('infinity-note').textContent=rank.threshold_is_infinite?'The corrected threshold is infinite; no finite line or warning exists.':'';
  $('step-status').textContent=`Sample ${step+1} of ${scores.length} · ${fixed(times[step])} s · score ${fixed(scores[step],6)}. Saved data, not live monitoring.`;
+ if (announce) announceSample();
  $('sample-body').innerHTML=scores.map((s,i)=>`<tr${i===step?' class="current"':''}><td>${i+1}</td><td>${fixed(times[i])}</td><td>${fixed(s,6)}</td></tr>`).join('');
  $('play').disabled=scores.length<=1||step===scores.length-1;$('next-step').disabled=step===scores.length-1;$('reset-step').disabled=step===0;
 }
@@ -29,7 +33,38 @@ function selectRisk(value){stop();alpha=value;for(const b of document.querySelec
 function record(){return {project:'Alarm Ledger',episode:current.id,nominal_alpha:alpha,frozen_primary:alpha==='0.10',released:result('released_maximum'),finite_rank:result('rank_maximum'),thresholds:{released:arm('released_maximum').threshold,finite_rank:arm('rank_maximum').threshold,finite_rank_is_infinite:arm('rank_maximum').threshold_is_infinite},selected_sample:{index:step,time_seconds:current.times[step]/3,cumulative_score:current.cumulative[step]},all_saved_samples:current.times.map((t,i)=>({seconds:t/3,score:current.cumulative[i]})),note:$('note').value,source:'input.json · '+current.id,freeze:'cb2f5b9',upstream:'6dc89ca4cb30f75ce834811c2d1b31f7ffadf7b5',limits:['Retrospective cached single-task census, not new robot/model trials.','Primary10%rank calibration loses three correct warnings and removes three false alarms.','Finite-sample rank requires nominal exchangeability; no OOD or robot safety guarantee.','At5%andn10, corrected threshold is infinite and emits no alarms.','Joint VLM calibration remains unrun: calibration predictions absent.']};}
 function memo(){const r=record();return `Alarm Ledger — episode review\nEpisode: ${r.episode}\nNominal alpha: ${r.nominal_alpha}${r.frozen_primary?' (frozen primary)':' (secondary exploration)'}\nReleased warning: ${r.released.predicted_failure}, first time ${r.released.detection_seconds??'none'} s\nCorrected warning: ${r.finite_rank.predicted_failure}, first time ${r.finite_rank.detection_seconds??'none'} s\nThresholds: released ${r.thresholds.released}; corrected ${r.thresholds.finite_rank_is_infinite?'infinity':r.thresholds.finite_rank}\nSelected sample ${r.selected_sample.index+1}: ${r.selected_sample.time_seconds} s, score ${r.selected_sample.cumulative_score}\n\nMy note:\n${r.note}\n\nSource: ${r.source}; freeze ${r.freeze}; upstream ${r.upstream}\n\nLimits:\n${r.limits.map(x=>'- '+x).join('\n')}\n`;}
 function download(ext,body,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type}));a.download=`alarm-review-${current.id}-${alpha}.${ext}`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
-$('next-step').addEventListener('click',()=>{stop();step=Math.min(step+1,current.times.length-1);plot();});$('reset-step').addEventListener('click',()=>{stop();step=0;plot();});$('play').addEventListener('click',()=>{if(timer){stop();return;}if(matchMedia('(prefers-reduced-motion: reduce)').matches){$('step-status').textContent='Reduced motion: use Next sample for a static step.';return;}if(step===current.times.length-1)step=0;$('play').textContent='Stop playback';timer=setInterval(()=>{step=Math.min(step+1,current.times.length-1);plot();if(step===current.times.length-1)stop();},700);});
+$('next-step').addEventListener('click', () => {
+  stop();
+  step = Math.min(step + 1, current.times.length - 1);
+  plot();
+});
+$('reset-step').addEventListener('click', () => {
+  stop();
+  step = 0;
+  plot();
+});
+$('play').addEventListener('click', () => {
+  if (timer) {
+    stop();
+    announceSample('Playback paused. ');
+    return;
+  }
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    $('step-status').textContent = 'Reduced motion: use Next sample for a static step.';
+    announceSample();
+    return;
+  }
+  if (step === current.times.length - 1) step = 0;
+  $('play').textContent = 'Stop playback';
+  timer = setInterval(() => {
+    step = Math.min(step + 1, current.times.length - 1);
+    plot(false);
+    if (step === current.times.length - 1) {
+      stop();
+      announceSample('Playback finished. ');
+    }
+  }, 700);
+});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change',()=>stop());new IntersectionObserver(entries=>{if(!entries[0].isIntersecting)stop();}).observe($('plot'));
 $('save').addEventListener('click',()=>{$('note-status').textContent=store.set(noteKey(),$('note').value)?'Saved this note locally. Nothing was sent.':'Browser storage is unavailable. Export to keep your note.';});$('clear').addEventListener('click',()=>{undoClear={key:noteKey(),value:store.get(noteKey()),draft:$('note').value};const ok=store.remove(noteKey());$('note').value='';$('undo-clear').disabled=false;$('note-status').textContent=ok?'Cleared the saved note. Undo is available.':'Could not clear browser storage. The draft is cleared; export or undo.';});$('undo-clear').addEventListener('click',()=>{if(!undoClear)return;$('note').value=undoClear.draft;if(undoClear.value!==null)store.set(undoClear.key,undoClear.value);undoClear=null;$('undo-clear').disabled=true;$('note-status').textContent='Restored the previous note.';});$('export').addEventListener('click',()=>download('txt',memo(),'text/plain'));$('export-json').addEventListener('click',()=>download('json',JSON.stringify(record(),null,2),'application/json'));$('export-html').addEventListener('click',()=>download('html','<!doctype html><html lang="en"><meta charset="utf-8"><title>Alarm review</title><body><h1>Alarm review</h1><pre style="white-space:pre-wrap;max-width:85ch">'+esc(memo())+'</pre></body></html>','text/html'));
 async function load(){stop();$('desk').hidden=true;$('load-error').hidden=true;$('data-status').textContent='Checking saved evidence…';try{const r=await fetch('study.json',{cache:'no-store'});if(!r.ok)throw Error('Saved data unavailable');const bytes=await r.arrayBuffer(),hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))).map(x=>x.toString(16).padStart(2,'0')).join('');if(hash!==document.querySelector('meta[name="study-sha256"]').content)throw Error('Checksum mismatch');data=JSON.parse(new TextDecoder().decode(bytes));if(data.input.test.length!==20||data.input.calibration.length!==10||data.results.arms.length!==12)throw Error('Incomplete evidence');$('episodes').innerHTML=data.input.test.map(x=>`<button data-id="${esc(x.id)}" aria-pressed="false" aria-label="Episode ${String(x.episode).padStart(2,'0')} · ${x.success?'Success':'Failure'}">${String(x.episode).padStart(2,'0')}<span>${x.success?'Success':'Failure'}</span></button>`).join('');for(const b of $('episodes').querySelectorAll('button'))b.addEventListener('click',()=>selectCase(b.dataset.id));$('desk').hidden=false;$('data-status').textContent='20 episodes / evidence verified';selectRisk('0.10');}catch{$('desk').hidden=true;$('load-error').hidden=false;$('data-status').textContent='Evidence unavailable';}}
