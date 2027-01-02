@@ -21,15 +21,23 @@ function verdict(name,label){const r=result(name);return `<strong>${label}</stro
 function announceSample(prefix = '') {
   $('replay-announcement').textContent = prefix + $('step-status').textContent;
 }
+const compactPlot = matchMedia("(max-width: 720px)");
+compactPlot.addEventListener("change", () => { if (current) plot(false); });
+
 function plot(announce = true){
  const original=arm('released_maximum'),rank=arm('rank_maximum');const scores=current.cumulative,times=current.times.map(t=>t/3),maxX=Math.max(...times,1),maxY=Math.max(...scores,original.threshold,rank.threshold||0,1)*1.12;
- const x=t=>65+t/maxX*690,y=s=>275-s/maxY*225;let svg=`<svg viewBox="0 0 810 330" role="img" aria-label="Saved cumulative score for episode ${current.episode}, with released and finite-rank thresholds"><title>Actual saved samples and calibrated thresholds</title>`;
- for(let i=0;i<=4;i++){const v=maxY*i/4,yy=y(v);svg+=`<line x1="65" y1="${yy}" x2="755" y2="${yy}" class="grid-line"/><text x="53" y="${yy+4}" text-anchor="end" class="plot-text">${fixed(v,1)}</text>`;const tt=maxX*i/4;svg+=`<text x="${x(tt)}" y="300" text-anchor="middle" class="plot-text">${fixed(tt,1)}</text>`;}
- svg+='<text x="65" y="25" class="plot-text">Cumulative score</text><text x="755" y="323" text-anchor="end" class="plot-text">Time (s)</text>';
- svg+=`<line x1="65" y1="${y(original.threshold)}" x2="755" y2="${y(original.threshold)}" class="original-line"/>`;
- if(!rank.threshold_is_infinite)svg+=`<line x1="65" y1="${y(rank.threshold)}" x2="755" y2="${y(rank.threshold)}" class="rank-line"/>`;
+ const compact = compactPlot.matches;
+ const width = compact ? 260 : 810;
+ const left = compact ? 46 : 65;
+ const right = compact ? 238 : 755;
+ const x=t=>left+t/maxX*(right-left),y=s=>275-s/maxY*225;
+ let svg=`<svg class="${compact ? 'compact-score' : ''}" viewBox="0 0 ${width} 330" role="img" aria-label="Saved cumulative score for episode ${current.episode}, with released and finite-rank thresholds"><title>Actual saved samples and calibrated thresholds</title>`;
+ for(let i=0;i<=4;i++){const v=maxY*i/4,yy=y(v);svg+=`<line x1="${left}" y1="${yy}" x2="${right}" y2="${yy}" class="grid-line"/><text x="${left-8}" y="${yy+4}" text-anchor="end" class="plot-text">${fixed(v,1)}</text>`;const tt=maxX*i/4;svg+=`<text x="${x(tt)}" y="300" text-anchor="middle" class="plot-text">${fixed(tt,1)}</text>`;}
+ svg+=`<text x="${left}" y="25" class="plot-text">Cumulative score</text><text x="${right}" y="323" text-anchor="end" class="plot-text">Time (s)</text>`;
+ svg+=`<line x1="${left}" y1="${y(original.threshold)}" x2="${right}" y2="${y(original.threshold)}" class="original-line"/>`;
+ if(!rank.threshold_is_infinite)svg+=`<line x1="${left}" y1="${y(rank.threshold)}" x2="${right}" y2="${y(rank.threshold)}" class="rank-line"/>`;
  const points=scores.map((s,i)=>`${x(times[i])},${y(s)}`);svg+=`<polyline points="${points.join(' ')}" class="score-line" opacity=".3"/><polyline points="${points.slice(0,step+1).join(' ')}" class="score-line"/>`;
- for(let i=0;i<scores.length;i++)svg+=`<circle cx="${x(times[i])}" cy="${y(scores[i])}" r="${i===step?6:3}" class="score-point${i===step?' current':''}"/>`;
+ for(let i=0;i<scores.length;i++)svg+=`<circle cx="${x(times[i])}" cy="${y(scores[i])}" r="${i===step?6:compact?2:3}" class="score-point${i===step?' current':''}"/>`;
  $('plot').innerHTML=svg+'</svg>';$('infinity-note').textContent=rank.threshold_is_infinite?'The corrected threshold is infinite; no finite line or warning exists.':'';
  $('step-status').textContent=`Sample ${step+1} of ${scores.length} · ${fixed(times[step])} s · score ${fixed(scores[step],6)}. Saved data, not live monitoring.`;
  if (announce) announceSample();

@@ -17,3 +17,6 @@
 @media (max-width: 480px) {
   main :is(h1, h2, h3) { overflow-wrap: anywhere; }
 }
+
+#plot .compact-score { min-width: 0; max-width: 31rem; margin-inline: auto; }
+.compact-score .plot-text { font-size: 14px; }
